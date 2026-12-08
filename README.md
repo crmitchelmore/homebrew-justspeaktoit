@@ -1,6 +1,6 @@
 # Homebrew Tap for Just Speak to It
 
-This is the official [Homebrew](https://brew.sh/) tap for [Just Speak to It](https://justspeaktoit.com), a native macOS voice transcription app.
+This is the official [Homebrew](https://brew.sh/) tap for [Just Speak to It](https://just-speak-to-it.thinkplay.chatgpt.site), a native macOS voice transcription app.
 
 ## Installation
 
@@ -32,4 +32,4 @@ Just Speak to It is a native macOS and iOS voice transcription app. Features inc
 - 📋 Auto-paste - transcribed text goes where you need it
 - 🎯 Personal corrections - teach it your vocabulary
 
-Learn more at [justspeaktoit.com](https://justspeaktoit.com) or view the [source code](https://github.com/crmitchelmore/justspeaktoit).
+Learn more at [Just Speak to It](https://just-speak-to-it.thinkplay.chatgpt.site) or view the [source code](https://github.com/crmitchelmore/justspeaktoit).

@@ -1,6 +1,6 @@
 class Speak < Formula
   desc "Terminal and agent automation client for Just Speak to It"
-  homepage "https://justspeaktoit.com"
+  homepage "https://just-speak-to-it.thinkplay.chatgpt.site"
   version "3.3.0"
   license "MIT"
 
