@@ -8,7 +8,7 @@ cask "justspeaktoit" do
   url "https://github.com/crmitchelmore/justspeaktoit/releases/download/mac-v#{version}/JustSpeakToIt-#{arch}.dmg"
   name "Just Speak to It"
   desc "Voice transcription with on-device or cloud processing"
-  homepage "https://justspeaktoit.com/"
+  homepage "https://just-speak-to-it.thinkplay.chatgpt.site/"
 
   livecheck do
     url :url
