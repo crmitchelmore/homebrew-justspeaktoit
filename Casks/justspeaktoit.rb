@@ -1,9 +1,9 @@
 cask "justspeaktoit" do
   arch arm: "arm64", intel: "universal"
 
-  version "3.3.0"
-  sha256 arm:   "353e957a4db3252d1efb2c9adb4a3c88502bb43d76c8a0fe4afc18ff165ca05d",
-         intel: "62b1974ac0002ee380565d961edb9bd74a07536530c6720edd3b02a22d357c27"
+  version "3.4.0"
+  sha256 arm:   "718c42e7bf3f0dbf89e3cef1d651f4f9468ffcc4f2f778b2bc83daaa68cf1955",
+         intel: "9c6fafcae5f5a2c4660e3136890d7909e2e49d83b90c36a4d3ba852239561f8b"
 
   url "https://github.com/crmitchelmore/justspeaktoit/releases/download/mac-v#{version}/JustSpeakToIt-#{arch}.dmg"
   name "Just Speak to It"
